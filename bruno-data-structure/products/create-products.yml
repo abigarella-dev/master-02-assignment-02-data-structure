@@ -1,0 +1,24 @@
+info:
+  name: create-products
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://127.0.0.1:8000/products
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Teclado", 
+        "price": 25.0, 
+        "stock": 10
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
