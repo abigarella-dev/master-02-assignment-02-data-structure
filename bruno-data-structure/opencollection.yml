@@ -1,0 +1,10 @@
+opencollection: 1.0.0
+
+info:
+  name: bruno-data-structure
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

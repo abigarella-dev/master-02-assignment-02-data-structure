@@ -1,0 +1,20 @@
+info:
+  name: delete-orders
+  type: http
+  seq: 1
+
+http:
+  method: DELETE
+  url: http://127.0.0.1:8000/orders/:id
+  params:
+    - name: id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
